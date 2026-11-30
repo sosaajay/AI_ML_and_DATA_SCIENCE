@@ -7,7 +7,7 @@
 |---|---|
 | 📓 Notebook | [`Risk_Alert_Classifier.ipynb`](Risk_Alert_Classifier.ipynb) |
 | 🌐 Live Streamlit app | |
-| 🎥 Video explanation | `https://drive.google.com/file/d/1h-I6M1fBGBOSUn-HomVN2cfsrhyhIvJX/view?usp=sharing` |
+| 🎥 Video explanation |👉 **[https://drive.google.com/file/d/1h-I6M1fBGBOSUn-HomVN2cfsrhyhIvJX/view?usp=sharing]** |
 
 ---
 

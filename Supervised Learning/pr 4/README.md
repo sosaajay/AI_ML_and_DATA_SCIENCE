@@ -7,7 +7,7 @@
 | Resource | Link |
 |---|---|
 | 🚀 Live Streamlit app | `` |
-| 🎥 Video explanation (face + screen) | `https://drive.google.com/file/d/1Dq0sbjxdbj6-UwKnzbOO36ZYYIdL2D_u/view?usp=sharing` |
+| 🎥 Video explanation (face + screen) | 👉 **[https://drive.google.com/file/d/1Dq0sbjxdbj6-UwKnzbOO36ZYYIdL2D_u/view?usp=sharing]** |
 | 📓 Notebook | [`Message_Intelligence_System.ipynb`](Message_Intelligence_System.ipynb) |
 | 📘 Theory document (PDF) | [`Theory_Concepts.pdf`](Theory_Concepts.pdf) |
 
