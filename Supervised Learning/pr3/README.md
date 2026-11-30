@@ -6,8 +6,8 @@
 | Item | Link |
 |---|---|
 | 📓 Notebook | [`Risk_Alert_Classifier.ipynb`](Risk_Alert_Classifier.ipynb) |
-| 🌐 Live Streamlit app | `PASTE-YOUR-STREAMLIT-APP-URL-HERE` |
-| 🎥 Video explanation | `PASTE-YOUR-GOOGLE-DRIVE-OR-YOUTUBE-UNLISTED-LINK-HERE` |
+| 🌐 Live Streamlit app | |
+| 🎥 Video explanation | `https://drive.google.com/file/d/1h-I6M1fBGBOSUn-HomVN2cfsrhyhIvJX/view?usp=sharing` |
 
 ---
 
@@ -261,6 +261,4 @@ A sidebar **decision-threshold slider** lets the user trade recall against false
 | **SMOTE / ADASYN** | Synthetic minority over-sampling; ADASYN focuses on harder minority examples. |
 | **RandomizedSearchCV / GridSearchCV** | Random sampling of parameter combinations (fast exploration) vs exhaustive search over a grid (fine-tuning). |
 
-## 🎥 Video Explanation
-👉 **[https://drive.google.com/file/d/1h-I6M1fBGBOSUn-HomVN2cfsrhyhIvJX/view?usp=sharing]**
 

@@ -6,8 +6,8 @@
 
 | Resource | Link |
 |---|---|
-| 🚀 Live Streamlit app | `PASTE-YOUR-STREAMLIT-APP-URL-HERE` |
-| 🎥 Video explanation (face + screen) | `PASTE-YOUR-GOOGLE-DRIVE-OR-YOUTUBE-UNLISTED-LINK-HERE` |
+| 🚀 Live Streamlit app | `` |
+| 🎥 Video explanation (face + screen) | `https://drive.google.com/file/d/1Dq0sbjxdbj6-UwKnzbOO36ZYYIdL2D_u/view?usp=sharing` |
 | 📓 Notebook | [`Message_Intelligence_System.ipynb`](Message_Intelligence_System.ipynb) |
 | 📘 Theory document (PDF) | [`Theory_Concepts.pdf`](Theory_Concepts.pdf) |
 
@@ -191,7 +191,6 @@ Add your screenshots to the `screenshots/` folder and reference them here, for e
 ## 15. 🧰 Tech Stack
 Python 3 · pandas · NumPy · scikit-learn · matplotlib · seaborn · Streamlit · Jupyter Notebook · reportlab (theory PDF)
 
-## 🎥 Video Explanation
-👉 **[https://drive.google.com/file/d/1Dq0sbjxdbj6-UwKnzbOO36ZYYIdL2D_u/view?usp=sharing]**
+
 ---
 
