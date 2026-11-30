@@ -1,0 +1,11 @@
+Model,Accuracy,Precision,Recall,F1-Score,F2-Score,AUC-ROC
+Logistic Regression (baseline),0.9333,0.6739,0.3229,0.4366,0.3605,0.9204
+LogReg + Under-Sampling,0.8167,0.2905,0.8958,0.4388,0.6324,0.9225
+LogReg + Over-Sampling,0.8358,0.3123,0.875,0.4603,0.6432,0.9212
+LogReg + SMOTE,0.8442,0.3187,0.8333,0.4611,0.6299,0.9193
+LogReg + ADASYN,0.8375,0.3103,0.8438,0.4538,0.6279,0.9198
+Decision Tree (default),0.8842,0.3028,0.3438,0.322,0.3347,0.6375
+Random Forest (default),0.9292,0.7895,0.1562,0.2609,0.1861,0.8964
+Decision Tree (RandomizedSearch),0.7983,0.2235,0.6146,0.3278,0.4552,0.723
+Random Forest (RandomizedSearch),0.8667,0.3333,0.6667,0.4444,0.5556,0.8989
+Random Forest (GridSearch fine-tuned),0.8683,0.3385,0.6771,0.4514,0.5642,0.9015

@@ -1,0 +1,241 @@
+{
+  "final_model": "LogReg + Over-Sampling",
+  "balancing_technique": "Over-Sampling",
+  "features": [
+    "age",
+    "gender",
+    "income",
+    "employment_years",
+    "num_dependents",
+    "account_age_months",
+    "avg_monthly_txn_count",
+    "avg_txn_amount",
+    "night_txn_ratio",
+    "intl_txn_ratio",
+    "failed_txn_count",
+    "credit_score",
+    "credit_utilization",
+    "num_late_payments",
+    "existing_loans",
+    "debt_to_income",
+    "num_credit_inquiries"
+  ],
+  "feature_groups": {
+    "Demographic": [
+      "age",
+      "gender",
+      "income",
+      "employment_years",
+      "num_dependents"
+    ],
+    "Transaction": [
+      "account_age_months",
+      "avg_monthly_txn_count",
+      "avg_txn_amount",
+      "night_txn_ratio",
+      "intl_txn_ratio",
+      "failed_txn_count"
+    ],
+    "Credit": [
+      "credit_score",
+      "credit_utilization",
+      "num_late_payments",
+      "existing_loans",
+      "debt_to_income",
+      "num_credit_inquiries"
+    ]
+  },
+  "metrics": {
+    "Accuracy": 0.8358,
+    "Precision": 0.3123,
+    "Recall": 0.875,
+    "F1-Score": 0.4603,
+    "F2-Score": 0.6432,
+    "AUC-ROC": 0.9212
+  },
+  "confusion_matrix": {
+    "TN": 919,
+    "FP": 185,
+    "FN": 12,
+    "TP": 84
+  },
+  "all_models": [
+    {
+      "Model": "Logistic Regression (baseline)",
+      "Accuracy": 0.9333,
+      "Precision": 0.6739,
+      "Recall": 0.3229,
+      "F1-Score": 0.4366,
+      "F2-Score": 0.3605,
+      "AUC-ROC": 0.9204
+    },
+    {
+      "Model": "LogReg + Under-Sampling",
+      "Accuracy": 0.8167,
+      "Precision": 0.2905,
+      "Recall": 0.8958,
+      "F1-Score": 0.4388,
+      "F2-Score": 0.6324,
+      "AUC-ROC": 0.9225
+    },
+    {
+      "Model": "LogReg + Over-Sampling",
+      "Accuracy": 0.8358,
+      "Precision": 0.3123,
+      "Recall": 0.875,
+      "F1-Score": 0.4603,
+      "F2-Score": 0.6432,
+      "AUC-ROC": 0.9212
+    },
+    {
+      "Model": "LogReg + SMOTE",
+      "Accuracy": 0.8442,
+      "Precision": 0.3187,
+      "Recall": 0.8333,
+      "F1-Score": 0.4611,
+      "F2-Score": 0.6299,
+      "AUC-ROC": 0.9193
+    },
+    {
+      "Model": "LogReg + ADASYN",
+      "Accuracy": 0.8375,
+      "Precision": 0.3103,
+      "Recall": 0.8438,
+      "F1-Score": 0.4538,
+      "F2-Score": 0.6279,
+      "AUC-ROC": 0.9198
+    },
+    {
+      "Model": "Decision Tree (default)",
+      "Accuracy": 0.8842,
+      "Precision": 0.3028,
+      "Recall": 0.3438,
+      "F1-Score": 0.322,
+      "F2-Score": 0.3347,
+      "AUC-ROC": 0.6375
+    },
+    {
+      "Model": "Random Forest (default)",
+      "Accuracy": 0.9292,
+      "Precision": 0.7895,
+      "Recall": 0.1562,
+      "F1-Score": 0.2609,
+      "F2-Score": 0.1861,
+      "AUC-ROC": 0.8964
+    },
+    {
+      "Model": "Decision Tree (RandomizedSearch)",
+      "Accuracy": 0.7983,
+      "Precision": 0.2235,
+      "Recall": 0.6146,
+      "F1-Score": 0.3278,
+      "F2-Score": 0.4552,
+      "AUC-ROC": 0.723
+    },
+    {
+      "Model": "Random Forest (RandomizedSearch)",
+      "Accuracy": 0.8667,
+      "Precision": 0.3333,
+      "Recall": 0.6667,
+      "F1-Score": 0.4444,
+      "F2-Score": 0.5556,
+      "AUC-ROC": 0.8989
+    },
+    {
+      "Model": "Random Forest (GridSearch fine-tuned)",
+      "Accuracy": 0.8683,
+      "Precision": 0.3385,
+      "Recall": 0.6771,
+      "F1-Score": 0.4514,
+      "F2-Score": 0.5642,
+      "AUC-ROC": 0.9015
+    }
+  ],
+  "feature_ranges": {
+    "age": {
+      "min": 18.0,
+      "max": 75.0,
+      "median": 40.0
+    },
+    "gender": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "income": {
+      "min": 7017.0,
+      "max": 390671.0,
+      "median": 48228.0
+    },
+    "employment_years": {
+      "min": 0.0,
+      "max": 45.0,
+      "median": 18.0
+    },
+    "num_dependents": {
+      "min": 0.0,
+      "max": 6.0,
+      "median": 1.0
+    },
+    "account_age_months": {
+      "min": 1.0,
+      "max": 240.0,
+      "median": 34.0
+    },
+    "avg_monthly_txn_count": {
+      "min": 7.0,
+      "max": 46.0,
+      "median": 25.0
+    },
+    "avg_txn_amount": {
+      "min": 11.14,
+      "max": 1109.02,
+      "median": 89.04
+    },
+    "night_txn_ratio": {
+      "min": 0.002,
+      "max": 0.581,
+      "median": 0.125
+    },
+    "intl_txn_ratio": {
+      "min": 0.0,
+      "max": 0.519,
+      "median": 0.0575
+    },
+    "failed_txn_count": {
+      "min": 0.0,
+      "max": 6.0,
+      "median": 1.0
+    },
+    "credit_score": {
+      "min": 422.0,
+      "max": 850.0,
+      "median": 679.0
+    },
+    "credit_utilization": {
+      "min": 0.004,
+      "max": 0.921,
+      "median": 0.311
+    },
+    "num_late_payments": {
+      "min": 0.0,
+      "max": 7.0,
+      "median": 1.0
+    },
+    "existing_loans": {
+      "min": 0.0,
+      "max": 7.0,
+      "median": 1.0
+    },
+    "debt_to_income": {
+      "min": 0.02,
+      "max": 1.062,
+      "median": 0.314
+    },
+    "num_credit_inquiries": {
+      "min": 0.0,
+      "max": 9.0,
+      "median": 2.0
+    }
+  }
+}
