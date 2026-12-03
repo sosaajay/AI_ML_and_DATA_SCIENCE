@@ -1,8 +1,9 @@
+
 streamlit
 matplotlib
 pandas
 numpy
 scikit-learn
 plotly
-imbalanced-learn
 joblib
+imbalanced-learn
