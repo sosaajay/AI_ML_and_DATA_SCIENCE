@@ -34,7 +34,7 @@
 
 ## 🎥 Video walkthrough
 
-**Video:** `https://drive.google.com/file/d/1-eM4u0y91JffP3UIIdSlZef0p-lOJjxq/view?usp=sharing`  ·
+**Video:| 👉 **[https://drive.google.com/file/d/1-eM4u0y91JffP3UIIdSlZef0p-lOJjxq/view?usp=sharing]** |
 ## 🎯 Problem statement
 A digital payments company (think Paytm / Razorpay) processes millions of transactions; a tiny fraction is fraudulent and every missed case costs money and customer trust. The task is to build a robust fraud-detection pipeline that
 
